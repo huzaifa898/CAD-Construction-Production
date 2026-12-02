@@ -1,0 +1,69 @@
+/* Production admin components use the existing CAD typography, colours and spacing. */
+.cad-honeypot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important}
+.cad-newsletter-consent{display:flex!important;align-items:flex-start;gap:9px!important;font-size:12px!important;line-height:1.35!important;margin-top:12px!important;color:#e1e7ea!important}
+.cad-newsletter-consent input{width:15px!important;height:15px!important;margin:1px 0 0!important;flex:none!important;accent-color:#c58b53}
+.cad-admin-login{max-width:600px;margin-inline:auto;padding-top:80px;padding-bottom:96px}
+.cad-admin-login .cad-form{padding:38px;background:#f3f8fa;border:1px solid rgba(1,36,56,.16)}
+.cad-admin-login .cad-form label{display:block;margin-bottom:20px}
+.cad-admin-login>p{color:#5a6b78;font-size:14px;margin-top:22px}
+.cad-admin-session{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:20px 24px;background:#dbf4fc;color:#012438;margin-bottom:32px;font-size:14px}
+.cad-admin-dashboard{margin-bottom:76px;color:#012438;border:1px solid rgba(1,36,56,.15);padding:clamp(20px,3vw,38px);background:#fff}
+.cad-dashboard-head{display:flex;gap:24px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.cad-dashboard-head h2{font-size:clamp(24px,3vw,38px);font-weight:400;margin:10px 0}
+.cad-dashboard-head p{color:#5a6b78;max-width:550px;font-size:14px}
+.cad-dashboard-exports{display:flex;flex-wrap:wrap;gap:8px}
+.cad-dashboard-exports a{display:inline-flex;align-items:center;justify-content:center;padding:9px 12px;border:1px solid #012438;font-size:13px;color:#012438;text-decoration:none}
+.cad-dashboard-exports a:hover{background:#012438;color:white}
+.cad-dashboard-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:30px 0}
+.cad-dashboard-stat{padding:24px;background:#dbf4fc;display:flex;flex-direction:column;gap:4px}
+.cad-dashboard-stat strong{font-size:clamp(27px,3.5vw,43px);font-weight:400;line-height:1}
+.cad-dashboard-stat span{font-size:13px;color:#5a6b78}
+.cad-launch-check{border-left:3px solid #c58b53;background:#f5f8fa;padding:22px 26px}
+.cad-launch-check h3{margin:0 0 10px;font-size:19px}
+.cad-launch-check p,.cad-launch-check li{font-size:13px;line-height:1.6}
+.cad-launch-check ul{margin:10px 0 0;padding-left:18px}
+.cad-dashboard-sections,.cad-admin-end{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin:36px 0}
+.cad-dashboard-sections h3,.cad-admin-end h3,.cad-team-accounts h3{font-size:21px;margin:0 0 18px;font-weight:500}
+.cad-admin-entry{border-block-start:1px solid rgba(1,36,56,.13);padding:16px 0}
+.cad-admin-entry summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none}
+.cad-admin-entry summary::-webkit-details-marker{display:none}
+.cad-admin-entry summary>span:first-child{display:flex;flex-direction:column;gap:6px;min-width:0}
+.cad-admin-entry strong{font-size:15px;font-weight:600}
+.cad-admin-entry small{font-size:12px;color:#5a6b78;overflow-wrap:anywhere}
+.cad-admin-entry-state{font-size:11px;letter-spacing:.07em;text-transform:uppercase;border:1px solid #c58b53;padding:6px 8px;white-space:nowrap}
+.cad-admin-entry-body{padding:18px;background:#f6f9fa;margin-top:16px}
+.cad-admin-entry-body dl{margin:0 0 18px;display:grid;gap:9px}
+.cad-admin-entry-body dl>div{display:grid;grid-template-columns:110px 1fr;gap:12px;font-size:13px}
+.cad-admin-entry-body dt{color:#5a6b78;text-transform:capitalize}
+.cad-admin-entry-body dd{margin:0;overflow-wrap:anywhere;white-space:pre-wrap}
+.cad-file-links{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+.cad-file-links a{font-size:13px;text-decoration:underline;color:#012438;overflow-wrap:anywhere}
+.cad-notify-line{font-size:12px;color:#5a6b78}
+.cad-status-control select{font-size:14px;padding:9px;margin:10px 8px 10px 0;border:1px solid #5a6b78;background:white}
+.cad-admin-entry-body .cad-btn{font-size:12px;padding:10px 16px;min-height:40px}
+.cad-dashboard-empty{font-size:14px;color:#5a6b78}
+.cad-admin-end section{min-width:0}
+.cad-table{border-collapse:collapse;width:100%;font-size:12px;table-layout:fixed}
+.cad-table th,.cad-table td{text-align:left;padding:9px 6px;border-bottom:1px solid rgba(1,36,56,.16);overflow-wrap:anywhere}
+.cad-dashboard-form{display:grid;gap:14px;max-width:460px}
+.cad-dashboard-form label{display:grid;gap:6px;font-size:13px}
+.cad-dashboard-form input,.cad-dashboard-form select{border:1px solid #4d6070;background:#fff;border-radius:3px;min-height:42px;padding:8px 12px;color:#012438;width:100%}
+.cad-dashboard-form .cad-btn{width:max-content}
+.cad-inline-result{font-size:13px;color:#012438}
+.cad-team-accounts{border-top:1px solid rgba(1,36,56,.15);padding-top:24px}
+.cad-account-tags{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 24px}
+.cad-account-tags span{font-size:12px;background:#dbf4fc;padding:8px 12px}
+.cad-create-user{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}
+.cad-create-user .cad-btn{align-self:end}
+.cad-admin-check{display:flex!important;align-items:center;gap:10px}
+.cad-admin-check input{flex:none;width:19px!important;height:19px!important;accent-color:#012438}
+.cad-legal-body{max-width:750px;margin-inline:auto;white-space:normal}
+.cad-legal-body p{white-space:pre-wrap;margin:0 0 26px;line-height:1.8}
+.server-seo-fallback{padding:120px max(24px,5vw);background:#012438;color:white;min-height:60vh}
+.server-seo-fallback h1{font-size:clamp(36px,6vw,72px)}
+.cad-form-success:focus{outline:2px solid #c58b53;outline-offset:3px}
+@media(max-width:1023px){.cad-dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.cad-dashboard-sections,.cad-admin-end{grid-template-columns:1fr}.cad-create-user{grid-template-columns:1fr}}
+@media(max-width:560px){.cad-admin-dashboard{padding:16px}.cad-admin-session{align-items:flex-start}.cad-dashboard-stat{padding:15px}.cad-admin-entry-body dl>div{grid-template-columns:1fr;gap:1px}.cad-dashboard-exports a{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.cad-dashboard-exports a{transition:none}}
+.cad-retry-email{display:inline-block;background:transparent;border:0;border-bottom:1px solid #c58b53;color:#012438;font-size:12px;padding:2px 3px;margin-left:9px;cursor:pointer}
+.cad-retry-email:focus-visible{outline:2px solid #012438;outline-offset:2px}

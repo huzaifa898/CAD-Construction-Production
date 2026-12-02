@@ -1,0 +1,9 @@
+.git
+.env
+runtime*
+backups
+node_modules
+tests
+previews
+*.zip
+*.log

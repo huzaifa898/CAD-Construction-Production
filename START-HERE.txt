@@ -1,0 +1,43 @@
+CAD CONSTRUCTION - FULL-STACK WEBSITE
+=====================================
+
+This is the upgraded website, not the old HTML-only preview.
+The original CAD homepage, split-photo menu and dark footer remain intact.
+
+REQUIREMENT: Node.js version 22.16 or newer.
+
+WINDOWS
+  1. Unzip this folder.
+  2. Double-click START-WINDOWS.bat (this starts the site).
+  3. In a second terminal opened inside the folder, run:
+       npm run admin:create
+     Enter your email and a strong password.
+  4. Open http://localhost:8080
+  5. Sign in to the CMS at http://localhost:8080/admin
+
+MAC / LINUX
+  1. Unzip this folder and open a terminal in it.
+  2. cp .env.example .env
+  3. npm run admin:create
+  4. npm start
+  5. Open http://localhost:8080 and /admin
+
+No npm install is required. The server creates a local SQLite database.
+
+WORKING IN THIS BUILD
+- Real server-stored project enquiries and attachments
+- Real server-stored CV applications and secure private admin downloads
+- Newsletter subscriber records
+- Password-protected content management, drafts and publishing
+- Admin dashboard, exports, account roles and reset-password flow
+- Public project portfolio, galleries, search, SEO, navigation and responsive UI
+- Optional Resend email, Mailchimp and Google Analytics integrations
+
+IMPORTANT BEFORE PUBLIC LAUNCH
+- SITE_LIVE=false is intentional. Projects/photos/legal/company facts need approval.
+- Email notifications require an actual provider API key and company addresses.
+- A public deployment requires HTTPS, hosting, a domain, legal/privacy review,
+  malware scanning for uploaded CVs and final client sign-off.
+- Use the provided launch checklist before switching SITE_LIVE=true.
+
+Read README.md and SECURITY-AND-LAUNCH.md for configuration and deployment.

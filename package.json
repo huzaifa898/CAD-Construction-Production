@@ -1,0 +1,17 @@
+{
+  "name": "cad-construction-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CAD Construction website: visual frontend, SQLite CMS, applications and enquiries",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env server.js",
+    "admin:create": "node --env-file-if-exists=.env scripts/create-admin.js",
+    "test": "node --test tests/*.test.js",
+    "backup": "node --env-file-if-exists=.env scripts/backup.js"
+  }
+}

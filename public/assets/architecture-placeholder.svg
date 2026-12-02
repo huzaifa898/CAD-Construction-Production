@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#9fb8c0"/><stop offset=".55" stop-color="#546d75"/><stop offset="1" stop-color="#012438"/></linearGradient><linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e7e2d8"/><stop offset="1" stop-color="#9ba8a9"/></linearGradient><pattern id="glass" width="83" height="93" patternUnits="userSpaceOnUse"><path d="M0 0V93M0 0H83" stroke="#c9d7d7" stroke-width="8" opacity=".75"/><rect x="6" y="5" width="72" height="83" fill="#294f60" opacity=".5"/></pattern><linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5c716c"/><stop offset="1" stop-color="#192c33"/></linearGradient></defs>
+<rect width="1400" height="900" fill="url(#sky)"/><circle cx="1100" cy="220" r="155" fill="#ffe3bd" opacity=".4"/>
+<path d="M0 610 290 550 480 575 890 490 1400 600V900H0Z" fill="#344d53" opacity=".45"/><path d="M0 725 1400 690 1400 900H0Z" fill="url(#floor)"/>
+<polygon points="360,270 920,150 1150,230 600,360" fill="#f2ede6"/>
+<polygon points="360,270 600,360 600,750 360,690" fill="#8dabae"/>
+<polygon points="600,360 1150,230 1150,720 600,750" fill="url(#wall)"/>
+<polygon points="650,400 1105,296 1105,675 650,705" fill="#223f4c"/><polygon points="650,400 1105,296 1105,675 650,705" fill="url(#glass)" opacity=".85"/>
+<path d="M650 400 1105 296 1105 675 650 705Z" fill="none" stroke="#d3b18a" stroke-width="13"/>
+<path d="M570 368 570 747M360 270 360 690M1150 230 1150 720M600 750 1150 720" stroke="#e7e9df" stroke-width="15" opacity=".8"/>
+<path d="M0 800 1400 758" stroke="#d5aa7d" stroke-width="5" opacity=".5"/>
+<path d="M0 841 1400 809M0 888 1400 860" stroke="#c2d0cf" stroke-width="2" opacity=".25"/>
+<g fill="#284b44"><circle cx="150" cy="640" r="115"/><circle cx="1200" cy="640" r="130"/><circle cx="1310" cy="620" r="90"/></g>
+<g stroke="#4d6b5a" stroke-width="15"><path d="M150 690v180M1200 665v230M1310 700v200"/></g>
+</svg>

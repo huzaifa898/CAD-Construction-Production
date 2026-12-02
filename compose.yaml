@@ -1,0 +1,21 @@
+services:
+  website:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      DATA_DIR: /app/runtime
+      PORT: 8080
+    ports:
+      # Binds only to the host's loopback interface; use a TLS reverse proxy for public access.
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - cad_runtime:/app/runtime
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=64m
+volumes:
+  cad_runtime:
